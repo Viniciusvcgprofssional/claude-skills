@@ -65,7 +65,7 @@ Cada pasta é uma skill pronta: você instala e o Claude passa a fazer aquela ta
 
 ## Como instalar
 
-**No Claude (app ou claude.ai):** baixe a pasta da skill, compacte em `.zip` e envie em *Configurações → Capacidades → Skills*.
+**No Claude (app ou claude.ai):** baixe o `.zip` da skill na [última release](../../releases/latest) e envie em *Configurações → Capacidades → Skills*. Cada zip já vem com a licença.
 
 **No Claude Code:** copie a pasta para `~/.claude/skills/`:
 
